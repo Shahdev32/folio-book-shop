@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Folio — A Bookshop</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Mono:wght@400;500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="#" class="nav-logo">Folio</a>
+  <div class="nav-center">
+    <a href="#featured">Featured</a>
+    <a href="#collection">Collection</a>
+    <a href="#genres">Genres</a>
+    <a href="#newsletter">Newsletter</a>
+  </div>
+  <div class="nav-right">
+    <button class="icon-btn" id="searchToggle" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+    </button>
+    <button class="icon-btn cart-btn" aria-label="Cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="search-close" id="searchClose">✕</button>
+  <div class="search-inner">
+    <p class="search-label">What are you looking for?</p>
+    <input type="text" id="searchInput" placeholder="Title, author, genre…" autocomplete="off"/>
+    <div class="search-tags">
+      <span class="s-tag" data-filter="all">All</span>
+      <span class="s-tag" data-filter="Fiction">Fiction</span>
+      <span class="s-tag" data-filter="Philosophy">Philosophy</span>
+      <span class="s-tag" data-filter="Science">Science</span>
+      <span class="s-tag" data-filter="History">History</span>
+      <span class="s-tag" data-filter="Poetry">Poetry</span>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-text">FOLIO</div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="dot"></span> Est. 2024 &nbsp;·&nbsp; Curated reads
+    </div>
+    <h1 class="hero-title">
+      Every great<br/>
+      <em>story</em> begins<br/>
+      with a page.
+    </h1>
+    <p class="hero-sub">Handpicked books for the curious mind. Explore fiction, philosophy, science, and the worlds in between.</p>
+    <div class="hero-actions">
+      <a href="#collection" class="btn-primary">Browse Collection</a>
+      <a href="#featured" class="btn-ghost">This Month's Pick ↓</a>
+    </div>
+  </div>
+  <div class="hero-book-stack">
+    <div class="stack-book sb1">
+      <div class="sb-spine">The Stranger</div>
+    </div>
+    <div class="stack-book sb2">
+      <div class="sb-spine">1984</div>
+    </div>
+    <div class="stack-book sb3">
+      <div class="sb-spine">Cosmos</div>
+    </div>
+    <div class="stack-book sb4">
+      <div class="sb-spine">Dune</div>
+    </div>
+    <div class="stack-book sb5">
+      <div class="sb-spine">Meditations</div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span>Fiction</span><span class="sep">✦</span>
+    <span>Philosophy</span><span class="sep">✦</span>
+    <span>Science</span><span class="sep">✦</span>
+    <span>History</span><span class="sep">✦</span>
+    <span>Poetry</span><span class="sep">✦</span>
+    <span>Biography</span><span class="sep">✦</span>
+    <span>Mystery</span><span class="sep">✦</span>
+    <span>Fiction</span><span class="sep">✦</span>
+    <span>Philosophy</span><span class="sep">✦</span>
+    <span>Science</span><span class="sep">✦</span>
+    <span>History</span><span class="sep">✦</span>
+    <span>Poetry</span><span class="sep">✦</span>
+    <span>Biography</span><span class="sep">✦</span>
+    <span>Mystery</span><span class="sep">✦</span>
+  </div>
+</div>
+
+<!-- FEATURED -->
+<section class="featured" id="featured">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Editor's Pick</span>
+      <h2>This Month's<br/><em>Featured</em> Read</h2>
+    </div>
+    <div class="featured-inner">
+      <div class="featured-book">
+        <div class="feat-cover" style="--c1:#1a1a2e;--c2:#16213e;--accent:#e94560;">
+          <div class="feat-cover-title">Dune</div>
+          <div class="feat-cover-author">Frank Herbert</div>
+          <div class="feat-decor-circle"></div>
+        </div>
+        <div class="feat-badge">⭐ 4.9</div>
+      </div>
+      <div class="featured-info">
+        <div class="feat-genre-tag">Science Fiction</div>
+        <h3 class="feat-title">Dune</h3>
+        <p class="feat-author">by Frank Herbert · 1965</p>
+        <p class="feat-desc">Set on the desert planet Arrakis, Dune is the story of the boy Paul Atreides—heir to a noble family tasked with ruling an inhospitable world—and his journey toward a destiny greater than he could ever have imagined. A Hugo and Nebula Award winner.</p>
+        <div class="feat-meta">
+          <div class="meta-item"><span>Pages</span><strong>688</strong></div>
+          <div class="meta-item"><span>Language</span><strong>English</strong></div>
+          <div class="meta-item"><span>Genre</span><strong>Sci-Fi</strong></div>
+        </div>
+        <div class="feat-price-row">
+          <div class="feat-price">$18.99</div>
+          <button class="btn-primary" onclick="addToCart('Dune', '$18.99')">Add to Cart</button>
+          <button class="btn-ghost">Wishlist ♡</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GENRES -->
+<section class="genres" id="genres">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Browse by</span>
+      <h2>Explore <em>Genres</em></h2>
+    </div>
+    <div class="genres-grid">
+      <div class="genre-card" data-genre="Fiction" onclick="filterByGenre('Fiction')">
+        <div class="genre-icon">📖</div>
+        <h3>Fiction</h3>
+        <p>Timeless stories</p>
+        <span class="genre-count">12 books</span>
+      </div>
+      <div class="genre-card" data-genre="Philosophy" onclick="filterByGenre('Philosophy')">
+        <div class="genre-icon">🏛️</div>
+        <h3>Philosophy</h3>
+        <p>Wisdom of ages</p>
+        <span class="genre-count">6 books</span>
+      </div>
+      <div class="genre-card" data-genre="Science" onclick="filterByGenre('Science')">
+        <div class="genre-icon">🔭</div>
+        <h3>Science</h3>
+        <p>Explore the cosmos</p>
+        <span class="genre-count">8 books</span>
+      </div>
+      <div class="genre-card" data-genre="History" onclick="filterByGenre('History')">
+        <div class="genre-icon">🗺️</div>
+        <h3>History</h3>
+        <p>Learn the past</p>
+        <span class="genre-count">7 books</span>
+      </div>
+      <div class="genre-card" data-genre="Poetry" onclick="filterByGenre('Poetry')">
+        <div class="genre-icon">🖋️</div>
+        <h3>Poetry</h3>
+        <p>Words that sing</p>
+        <span class="genre-count">4 books</span>
+      </div>
+      <div class="genre-card" data-genre="all" onclick="filterByGenre('all')">
+        <div class="genre-icon">✨</div>
+        <h3>All Books</h3>
+        <p>Everything we love</p>
+        <span class="genre-count">37 books</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="collection" id="collection">
+  <div class="container">
+    <div class="collection-header">
+      <div class="section-head left">
+        <span class="eyebrow">The shelves</span>
+        <h2>Our <em>Collection</em></h2>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Fiction">Fiction</button>
+        <button class="filter-btn" data-filter="Philosophy">Philosophy</button>
+        <button class="filter-btn" data-filter="Science">Science</button>
+        <button class="filter-btn" data-filter="History">History</button>
+        <button class="filter-btn" data-filter="Poetry">Poetry</button>
+      </div>
+    </div>
+
+    <div class="books-grid" id="booksGrid"></div>
+
+    <div class="load-more-wrap">
+      <button class="btn-ghost load-more" id="loadMoreBtn">Load More Books</button>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE BANNER -->
+<section class="quote-banner">
+  <div class="qb-inner">
+    <div class="qb-mark">"</div>
+    <blockquote>A reader lives a thousand lives before he dies. The man who never reads lives only one.</blockquote>
+    <cite>— George R.R. Martin</cite>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+  <div class="container">
+    <div class="nl-inner">
+      <div class="nl-text">
+        <span class="eyebrow">Stay in the loop</span>
+        <h2>New arrivals, <em>delivered</em> to your inbox.</h2>
+        <p>Get curated picks, author spotlights, and reading recommendations every two weeks. No spam, ever.</p>
+      </div>
+      <form class="nl-form" onsubmit="handleNewsletter(event)">
+        <div class="nl-input-wrap">
+          <input type="email" placeholder="your@email.com" required/>
+          <button type="submit">Subscribe</button>
+        </div>
+        <p class="nl-disclaimer">Join 12,000+ readers. Unsubscribe anytime.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Folio</div>
+      <p>A curated bookshop for the thoughtful reader. Every book on our shelves has been read and loved.</p>
+    </div>
+    <div class="footer-links">
+      <div class="fl-col">
+        <h4>Shop</h4>
+        <a href="#">New Arrivals</a>
+        <a href="#">Bestsellers</a>
+        <a href="#">Staff Picks</a>
+        <a href="#">Gift Cards</a>
+      </div>
+      <div class="fl-col">
+        <h4>About</h4>
+        <a href="#">Our Story</a>
+        <a href="#">Blog</a>
+        <a href="#">Events</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="fl-col">
+        <h4>Support</h4>
+        <a href="#">FAQ</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Folio Bookshop. All rights reserved.</p>
+    <div class="footer-socials">
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">Goodreads</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CART TOAST -->
+<div class="cart-toast" id="cartToast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
